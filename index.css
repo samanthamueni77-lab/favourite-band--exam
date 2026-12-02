@@ -1,0 +1,19 @@
+body{
+    color: darkorchid;
+    font-family: 'Courier New';
+    font-size: larger;
+    background-color: aqua;
+    font-style: italic;
+    border: dotted brown;
+}
+ul{
+    color: blue;
+    border: dotted palevioletred;
+}
+a{
+    color: black;
+    
+}
+ol{
+    color: gold;
+}
